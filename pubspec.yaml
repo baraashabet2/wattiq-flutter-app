@@ -1,0 +1,54 @@
+name: wattiq
+description: توثيق أضرار الممتلكات للمطالبة بالتعويض
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_localizations:
+    sdk: flutter
+
+  # قاعدة البيانات المحلية
+  sqflite: ^2.3.0
+  path: ^1.8.3
+
+  # التخزين البسيط
+  shared_preferences: ^2.2.0
+
+  # الكاميرا والصور
+  image_picker: ^1.0.4
+  image: ^4.1.3
+
+  # الموقع الجغرافي
+  geolocator: ^10.1.0
+
+  # توليد PDF
+  pdf: ^3.10.7
+  printing: ^5.12.0
+
+  # مسارات الملفات
+  path_provider: ^2.1.1
+  permission_handler: ^11.0.1
+
+  # إدارة الحالة
+  provider: ^6.1.1
+
+  # أيقونات
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
