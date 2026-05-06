@@ -1,16 +1,23 @@
-# wattiq
+# Wattiq Flutter App
 
-A new Flutter project.
+A Flutter mobile application with clean UI, organized structure, location services, local database, and state management.
 
-## Getting Started
+## Tech Stack
 
-This project is a starting point for a Flutter application.
+- Flutter
+- Dart
+- Provider
+- Geolocator
+- Local Database
 
-A few resources to get you started if this is your first Flutter project:
+## Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Onboarding screens
+- Report creation flow
+- Location service integration
+- Organized project architecture
+- Clean and reusable code structure
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Developer
+
+Baraa Shabet
